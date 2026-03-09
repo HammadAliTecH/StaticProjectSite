@@ -1,0 +1,64 @@
+    body
+    {
+         padding-top: 50px;
+         padding-bottom: 50px;
+    }
+    .display_box
+    {
+        height: 110%;
+        width: 30%;
+        border-radius: 50px;
+       box-shadow: 0 0 10px rgba(0,0,0,0.3);
+    }
+    .op_button
+    {
+        background-color: transparent;
+    }
+    .blink {
+  animation: blinker 1s linear infinite;
+}
+
+@keyframes blinker {
+  0% { opacity: 1; }
+  50% { opacity: 0; }
+  100% { opacity: 1; }
+}
+.nested_option
+{
+    display: none;
+}
+.option_2
+{
+    display: none;
+}
+.main_box
+{
+    height: 100%;
+    width: 100%;
+    border-radius: 50px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.3);
+}
+    .box_1
+    {
+        height: 200px;
+        width: 200px;
+    border-radius: 50px;
+       box-shadow: 0 0 10px rgba(0,0,0,0.3);
+    }
+    .box_2
+    {
+        height: 200px;
+        width: 200px;
+        border-radius: 50px;
+       box-shadow: 0 0 10px rgba(0,0,0,0.3);
+    }
+    .haseeb_logo
+    {
+        font-size: 10px;
+    }
+    .grade
+    {
+        font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+        font-size: 30px;
+        text-decoration: underline;
+    }
